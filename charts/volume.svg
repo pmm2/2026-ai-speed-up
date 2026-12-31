@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="570" viewBox="0 0 760 570" role="img" aria-label="Change in merged changes, 2025 to 2026" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif"><rect width="760" height="570" fill="#ffffff"/>
+<text x="20.0" y="28.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Change in merged changes, 2025 to 2026</text>
+<text x="20.0" y="48.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Jan 1 - Dec 30 of each year. Bots excluded. * = commits, not PRs.</text>
+<text x="120.0" y="86.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">nginx</text>
+<path d="M310.9,75H696.0Q700.0,75 700.0,79.0V85.0Q700.0,89 696.0,89H310.9Z" fill="#257de0"/>
+<text x="706.0" y="86.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">+152%</text>
+<text x="120.0" y="110.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">rails</text>
+<path d="M310.9,99H635.4Q639.4,99 639.4,103.0V109.0Q639.4,113 635.4,113H310.9Z" fill="#257de0"/>
+<text x="645.4" y="110.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">+128%</text>
+<text x="120.0" y="134.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">vscode</text>
+<path d="M310.9,123H552.5Q556.5,123 556.5,127.0V133.0Q556.5,137 552.5,137H310.9Z" fill="#257de0"/>
+<text x="562.5" y="134.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">+96%</text>
+<text x="120.0" y="158.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">redis</text>
+<path d="M310.9,147H535.8Q539.8,147 539.8,151.0V157.0Q539.8,161 535.8,161H310.9Z" fill="#257de0"/>
+<text x="545.8" y="158.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">+90%</text>
+<text x="120.0" y="182.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">envoy</text>
+<path d="M310.9,171H500.5Q504.5,171 504.5,175.0V181.0Q504.5,185 500.5,185H310.9Z" fill="#257de0"/>
+<text x="510.5" y="182.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">+76%</text>
+<text x="120.0" y="206.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">prometheus</text>
+<path d="M310.9,195H492.9Q496.9,195 496.9,199.0V205.0Q496.9,209 492.9,209H310.9Z" fill="#257de0"/>
+<text x="502.9" y="206.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">+73%</text>
+<text x="120.0" y="230.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">sqlite *</text>
+<path d="M310.9,219H456.8Q460.8,219 460.8,223.0V229.0Q460.8,233 456.8,233H310.9Z" fill="#257de0"/>
+<text x="466.8" y="230.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">+59%</text>
+<text x="120.0" y="254.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">llvm-project</text>
+<path d="M310.9,243H440.4Q444.4,243 444.4,247.0V253.0Q444.4,257 440.4,257H310.9Z" fill="#257de0"/>
+<text x="450.4" y="254.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">+52%</text>
+<text x="120.0" y="278.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">go *</text>
+<path d="M310.9,267H416.1Q420.1,267 420.1,271.0V277.0Q420.1,281 416.1,281H310.9Z" fill="#257de0"/>
+<text x="426.1" y="278.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">+43%</text>
+<text x="120.0" y="302.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">grafana</text>
+<path d="M310.9,291H409.5Q413.5,291 413.5,295.0V301.0Q413.5,305 409.5,305H310.9Z" fill="#257de0"/>
+<text x="419.5" y="302.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">+40%</text>
+<text x="120.0" y="326.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">linux *</text>
+<path d="M310.9,315H408.4Q412.4,315 412.4,319.0V325.0Q412.4,329 408.4,329H310.9Z" fill="#257de0"/>
+<text x="418.4" y="326.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">+40%</text>
+<text x="120.0" y="350.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">kubernetes</text>
+<path d="M310.9,339H400.0Q404.0,339 404.0,343.0V349.0Q404.0,353 400.0,353H310.9Z" fill="#257de0"/>
+<text x="410.0" y="350.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">+36%</text>
+<text x="120.0" y="374.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">cpython</text>
+<path d="M310.9,363H369.5Q373.5,363 373.5,367.0V373.0Q373.5,377 369.5,377H310.9Z" fill="#257de0"/>
+<text x="379.5" y="374.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">+24%</text>
+<text x="120.0" y="398.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">postgres *</text>
+<path d="M310.9,387H362.4Q366.4,387 366.4,391.0V397.0Q366.4,401 362.4,401H310.9Z" fill="#257de0"/>
+<text x="372.4" y="398.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">+22%</text>
+<text x="120.0" y="422.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">git *</text>
+<path d="M310.9,411H349.8Q353.8,411 353.8,415.0V421.0Q353.8,425 349.8,425H310.9Z" fill="#257de0"/>
+<text x="359.8" y="422.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">+17%</text>
+<text x="120.0" y="446.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">rust</text>
+<path d="M310.9,435H345.0Q349.0,435 349.0,439.0V445.0Q349.0,449 345.0,449H310.9Z" fill="#257de0"/>
+<text x="355.0" y="446.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">+15%</text>
+<text x="120.0" y="470.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">kafka</text>
+<path d="M310.9,459H325.8Q329.8,459 329.8,463.0V469.0Q329.8,473 325.8,473H310.9Z" fill="#257de0"/>
+<text x="335.8" y="470.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">+7%</text>
+<text x="120.0" y="494.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">terraform</text>
+<path d="M310.9,483H291.3Q287.3,483 287.3,487.0V493.0Q287.3,497 291.3,497H310.9Z" fill="#257de0"/>
+<text x="281.3" y="494.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">-9%</text>
+<text x="120.0" y="518.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">moby</text>
+<path d="M310.9,507H253.2Q249.2,507 249.2,511.0V517.0Q249.2,521 253.2,521H310.9Z" fill="#257de0"/>
+<text x="243.2" y="518.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">-24%</text>
+<text x="120.0" y="542.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">react</text>
+<path d="M310.9,531H179.0Q175.0,531 175.0,535.0V541.0Q175.0,545 179.0,545H310.9Z" fill="#257de0"/>
+<text x="169.0" y="542.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">-53%</text>
+<line x1="310.9" y1="70.0" x2="310.9" y2="550.0" stroke="#666666" stroke-width="1"/>
+</svg>
