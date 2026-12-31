@@ -1,104 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="608" viewBox="0 0 760 608" role="img" aria-label="Median size of a merged change (lines added + deleted)" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif"><rect width="760" height="608" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480" role="img" aria-label="Median size of a merged change (lines added + deleted)" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif"><rect width="1000" height="480" fill="#ffffff"/>
 <text x="20.0" y="28.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Median size of a merged change (lines added + deleted)</text>
 <text x="20.0" y="48.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Jan 1 - Dec 30 of each year. Bots excluded. * = commits, not PRs.</text>
-<circle cx="30.0" cy="70.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<text x="42.0" y="74.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">2025</text>
-<circle cx="90.0" cy="70.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
-<text x="102.0" y="74.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">2026</text>
-<line x1="130.0" y1="96.0" x2="130.0" y2="576.0" stroke="#e6e6e6" stroke-width="1"/>
-<text x="130.0" y="592.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">0</text>
-<line x1="204.2" y1="96.0" x2="204.2" y2="576.0" stroke="#e6e6e6" stroke-width="1"/>
-<text x="204.2" y="592.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">20</text>
-<line x1="278.4" y1="96.0" x2="278.4" y2="576.0" stroke="#e6e6e6" stroke-width="1"/>
-<text x="278.4" y="592.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">40</text>
-<line x1="352.5" y1="96.0" x2="352.5" y2="576.0" stroke="#e6e6e6" stroke-width="1"/>
-<text x="352.5" y="592.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">60</text>
-<line x1="426.7" y1="96.0" x2="426.7" y2="576.0" stroke="#e6e6e6" stroke-width="1"/>
-<text x="426.7" y="592.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">80</text>
-<line x1="500.9" y1="96.0" x2="500.9" y2="576.0" stroke="#e6e6e6" stroke-width="1"/>
-<text x="500.9" y="592.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">100</text>
-<line x1="575.1" y1="96.0" x2="575.1" y2="576.0" stroke="#e6e6e6" stroke-width="1"/>
-<text x="575.1" y="592.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">120</text>
-<line x1="649.3" y1="96.0" x2="649.3" y2="576.0" stroke="#e6e6e6" stroke-width="1"/>
-<text x="649.3" y="592.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">140</text>
-<text x="120.0" y="112.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">terraform</text>
-<line x1="454.5" y1="108.0" x2="691.9" y2="108.0" stroke="#b8b8b8" stroke-width="2"/>
-<circle cx="454.5" cy="108.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="691.9" cy="108.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
-<text x="120.0" y="136.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">react</text>
-<line x1="415.6" y1="132.0" x2="541.7" y2="132.0" stroke="#b8b8b8" stroke-width="2"/>
-<circle cx="415.6" cy="132.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="541.7" cy="132.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
-<text x="120.0" y="160.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">envoy</text>
-<line x1="300.6" y1="156.0" x2="525.0" y2="156.0" stroke="#b8b8b8" stroke-width="2"/>
-<circle cx="300.6" cy="156.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="525.0" cy="156.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
-<text x="120.0" y="184.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">grafana</text>
-<line x1="330.3" y1="180.0" x2="508.3" y2="180.0" stroke="#b8b8b8" stroke-width="2"/>
-<circle cx="330.3" cy="180.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="508.3" cy="180.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
-<text x="120.0" y="208.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">kubernetes</text>
-<line x1="319.2" y1="204.0" x2="489.8" y2="204.0" stroke="#b8b8b8" stroke-width="2"/>
-<circle cx="319.2" cy="204.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="489.8" cy="204.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
-<text x="120.0" y="232.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">vscode</text>
-<line x1="204.2" y1="228.0" x2="456.4" y2="228.0" stroke="#b8b8b8" stroke-width="2"/>
-<circle cx="204.2" cy="228.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="456.4" cy="228.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
-<text x="120.0" y="256.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">kafka</text>
-<line x1="363.7" y1="252.0" x2="437.8" y2="252.0" stroke="#b8b8b8" stroke-width="2"/>
-<circle cx="363.7" cy="252.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="437.8" cy="252.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
-<text x="120.0" y="280.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">rust</text>
-<line x1="397.0" y1="276.0" x2="430.4" y2="276.0" stroke="#b8b8b8" stroke-width="2"/>
-<circle cx="397.0" cy="276.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="430.4" cy="276.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
-<text x="120.0" y="304.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">llvm-project</text>
-<line x1="334.0" y1="300.0" x2="382.2" y2="300.0" stroke="#b8b8b8" stroke-width="2"/>
-<circle cx="334.0" cy="300.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="382.2" cy="300.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
-<text x="120.0" y="328.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">prometheus</text>
-<line x1="278.4" y1="324.0" x2="330.3" y2="324.0" stroke="#b8b8b8" stroke-width="2"/>
-<circle cx="278.4" cy="324.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="330.3" cy="324.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
-<text x="120.0" y="352.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">go *</text>
-<line x1="270.9" y1="348.0" x2="330.3" y2="348.0" stroke="#b8b8b8" stroke-width="2"/>
-<circle cx="270.9" cy="348.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="330.3" cy="348.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
-<text x="120.0" y="376.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">redis</text>
-<line x1="220.9" y1="372.0" x2="300.6" y2="372.0" stroke="#b8b8b8" stroke-width="2"/>
-<circle cx="220.9" cy="372.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="300.6" cy="372.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
-<text x="120.0" y="400.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">sqlite *</text>
-<line x1="267.2" y1="396.0" x2="300.6" y2="396.0" stroke="#b8b8b8" stroke-width="2"/>
-<circle cx="267.2" cy="396.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="300.6" cy="396.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
-<text x="120.0" y="424.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">moby</text>
-<line x1="315.4" y1="420.0" x2="267.2" y2="420.0" stroke="#b8b8b8" stroke-width="2"/>
-<circle cx="315.4" cy="420.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="267.2" cy="420.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
-<text x="120.0" y="448.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">cpython</text>
-<line x1="230.1" y1="444.0" x2="256.1" y2="444.0" stroke="#b8b8b8" stroke-width="2"/>
-<circle cx="230.1" cy="444.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="256.1" cy="444.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
-<text x="120.0" y="472.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">postgres *</text>
-<line x1="226.4" y1="468.0" x2="248.7" y2="468.0" stroke="#b8b8b8" stroke-width="2"/>
-<circle cx="226.4" cy="468.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="248.7" cy="468.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
-<text x="120.0" y="496.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">rails</text>
-<line x1="189.3" y1="492.0" x2="230.1" y2="492.0" stroke="#b8b8b8" stroke-width="2"/>
-<circle cx="189.3" cy="492.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="230.1" cy="492.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
-<text x="120.0" y="520.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">git *</text>
-<line x1="207.9" y1="516.0" x2="219.0" y2="516.0" stroke="#b8b8b8" stroke-width="2"/>
-<circle cx="207.9" cy="516.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="219.0" cy="516.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
-<text x="120.0" y="544.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">nginx</text>
-<line x1="211.6" y1="540.0" x2="185.6" y2="540.0" stroke="#b8b8b8" stroke-width="2"/>
-<circle cx="211.6" cy="540.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="185.6" cy="540.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
-<text x="120.0" y="568.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">linux *</text>
-<line x1="181.9" y1="564.0" x2="178.2" y2="564.0" stroke="#b8b8b8" stroke-width="2"/>
-<circle cx="181.9" cy="564.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="178.2" cy="564.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="20" y="64" width="12" height="12" rx="2" fill="#257de0"/>
+<text x="38.0" y="74.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">2025</text>
+<rect x="90" y="64" width="12" height="12" rx="2" fill="#f47230"/>
+<text x="108.0" y="74.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">2026</text>
+<line x1="50.0" y1="400.0" x2="980.0" y2="400.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="42.0" y="404.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400">0</text>
+<line x1="50.0" y1="362.5" x2="980.0" y2="362.5" stroke="#e6e6e6" stroke-width="1"/>
+<text x="42.0" y="366.5" font-size="11" fill="#666666" text-anchor="end" font-weight="400">20</text>
+<line x1="50.0" y1="325.0" x2="980.0" y2="325.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="42.0" y="329.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400">40</text>
+<line x1="50.0" y1="287.5" x2="980.0" y2="287.5" stroke="#e6e6e6" stroke-width="1"/>
+<text x="42.0" y="291.5" font-size="11" fill="#666666" text-anchor="end" font-weight="400">60</text>
+<line x1="50.0" y1="250.0" x2="980.0" y2="250.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="42.0" y="254.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400">80</text>
+<line x1="50.0" y1="212.5" x2="980.0" y2="212.5" stroke="#e6e6e6" stroke-width="1"/>
+<text x="42.0" y="216.5" font-size="11" fill="#666666" text-anchor="end" font-weight="400">100</text>
+<line x1="50.0" y1="175.0" x2="980.0" y2="175.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="42.0" y="179.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400">120</text>
+<line x1="50.0" y1="137.5" x2="980.0" y2="137.5" stroke="#e6e6e6" stroke-width="1"/>
+<text x="42.0" y="141.5" font-size="11" fill="#666666" text-anchor="end" font-weight="400">140</text>
+<line x1="50.0" y1="100.0" x2="980.0" y2="100.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="42.0" y="104.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400">160</text>
+<path d="M56.2,400V239.9Q56.2,235.9 60.2,235.9H68.2Q72.2,235.9 72.2,239.9V400Z" fill="#257de0"/>
+<path d="M74.2,400V119.9Q74.2,115.9 78.2,115.9H86.2Q90.2,115.9 90.2,119.9V400Z" fill="#f47230"/>
+<g transform="translate(77.2,416) rotate(-40)"><text x="0.0" y="0.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">terraform</text></g>
+<path d="M102.8,400V259.6Q102.8,255.6 106.8,255.6H114.8Q118.8,255.6 118.8,259.6V400Z" fill="#257de0"/>
+<path d="M120.8,400V195.9Q120.8,191.9 124.8,191.9H132.8Q136.8,191.9 136.8,195.9V400Z" fill="#f47230"/>
+<g transform="translate(123.8,416) rotate(-40)"><text x="0.0" y="0.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">react</text></g>
+<path d="M149.2,400V317.8Q149.2,313.8 153.2,313.8H161.2Q165.2,313.8 165.2,317.8V400Z" fill="#257de0"/>
+<path d="M167.2,400V204.3Q167.2,200.3 171.2,200.3H179.2Q183.2,200.3 183.2,204.3V400Z" fill="#f47230"/>
+<g transform="translate(170.2,416) rotate(-40)"><text x="0.0" y="0.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">envoy</text></g>
+<path d="M195.8,400V302.8Q195.8,298.8 199.8,298.8H207.8Q211.8,298.8 211.8,302.8V400Z" fill="#257de0"/>
+<path d="M213.8,400V212.8Q213.8,208.8 217.8,208.8H225.8Q229.8,208.8 229.8,212.8V400Z" fill="#f47230"/>
+<g transform="translate(216.8,416) rotate(-40)"><text x="0.0" y="0.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">grafana</text></g>
+<path d="M242.2,400V308.4Q242.2,304.4 246.2,304.4H254.2Q258.2,304.4 258.2,308.4V400Z" fill="#257de0"/>
+<path d="M260.2,400V222.1Q260.2,218.1 264.2,218.1H272.2Q276.2,218.1 276.2,222.1V400Z" fill="#f47230"/>
+<g transform="translate(263.2,416) rotate(-40)"><text x="0.0" y="0.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">kubernetes</text></g>
+<path d="M288.8,400V366.5Q288.8,362.5 292.8,362.5H300.8Q304.8,362.5 304.8,366.5V400Z" fill="#257de0"/>
+<path d="M306.8,400V239.0Q306.8,235.0 310.8,235.0H318.8Q322.8,235.0 322.8,239.0V400Z" fill="#f47230"/>
+<g transform="translate(309.8,416) rotate(-40)"><text x="0.0" y="0.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">vscode</text></g>
+<path d="M335.2,400V285.9Q335.2,281.9 339.2,281.9H347.2Q351.2,281.9 351.2,285.9V400Z" fill="#257de0"/>
+<path d="M353.2,400V248.4Q353.2,244.4 357.2,244.4H365.2Q369.2,244.4 369.2,248.4V400Z" fill="#f47230"/>
+<g transform="translate(356.2,416) rotate(-40)"><text x="0.0" y="0.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">kafka</text></g>
+<path d="M381.8,400V269.0Q381.8,265.0 385.8,265.0H393.8Q397.8,265.0 397.8,269.0V400Z" fill="#257de0"/>
+<path d="M399.8,400V252.1Q399.8,248.1 403.8,248.1H411.8Q415.8,248.1 415.8,252.1V400Z" fill="#f47230"/>
+<g transform="translate(402.8,416) rotate(-40)"><text x="0.0" y="0.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">rust</text></g>
+<path d="M428.2,400V300.9Q428.2,296.9 432.2,296.9H440.2Q444.2,296.9 444.2,300.9V400Z" fill="#257de0"/>
+<path d="M446.2,400V276.5Q446.2,272.5 450.2,272.5H458.2Q462.2,272.5 462.2,276.5V400Z" fill="#f47230"/>
+<g transform="translate(449.2,416) rotate(-40)"><text x="0.0" y="0.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">llvm-project</text></g>
+<path d="M474.8,400V329.0Q474.8,325.0 478.8,325.0H486.8Q490.8,325.0 490.8,329.0V400Z" fill="#257de0"/>
+<path d="M492.8,400V302.8Q492.8,298.8 496.8,298.8H504.8Q508.8,298.8 508.8,302.8V400Z" fill="#f47230"/>
+<g transform="translate(495.8,416) rotate(-40)"><text x="0.0" y="0.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">prometheus</text></g>
+<path d="M521.2,400V332.8Q521.2,328.8 525.2,328.8H533.2Q537.2,328.8 537.2,332.8V400Z" fill="#257de0"/>
+<path d="M539.2,400V302.8Q539.2,298.8 543.2,298.8H551.2Q555.2,298.8 555.2,302.8V400Z" fill="#f47230"/>
+<g transform="translate(542.2,416) rotate(-40)"><text x="0.0" y="0.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">go *</text></g>
+<path d="M567.8,400V358.1Q567.8,354.1 571.8,354.1H579.8Q583.8,354.1 583.8,358.1V400Z" fill="#257de0"/>
+<path d="M585.8,400V317.8Q585.8,313.8 589.8,313.8H597.8Q601.8,313.8 601.8,317.8V400Z" fill="#f47230"/>
+<g transform="translate(588.8,416) rotate(-40)"><text x="0.0" y="0.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">redis</text></g>
+<path d="M614.2,400V334.6Q614.2,330.6 618.2,330.6H626.2Q630.2,330.6 630.2,334.6V400Z" fill="#257de0"/>
+<path d="M632.2,400V317.8Q632.2,313.8 636.2,313.8H644.2Q648.2,313.8 648.2,317.8V400Z" fill="#f47230"/>
+<g transform="translate(635.2,416) rotate(-40)"><text x="0.0" y="0.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">sqlite *</text></g>
+<path d="M660.8,400V310.2Q660.8,306.2 664.8,306.2H672.8Q676.8,306.2 676.8,310.2V400Z" fill="#257de0"/>
+<path d="M678.8,400V334.6Q678.8,330.6 682.8,330.6H690.8Q694.8,330.6 694.8,334.6V400Z" fill="#f47230"/>
+<g transform="translate(681.8,416) rotate(-40)"><text x="0.0" y="0.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">moby</text></g>
+<path d="M707.2,400V353.4Q707.2,349.4 711.2,349.4H719.2Q723.2,349.4 723.2,353.4V400Z" fill="#257de0"/>
+<path d="M725.2,400V340.2Q725.2,336.2 729.2,336.2H737.2Q741.2,336.2 741.2,340.2V400Z" fill="#f47230"/>
+<g transform="translate(728.2,416) rotate(-40)"><text x="0.0" y="0.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">cpython</text></g>
+<path d="M753.8,400V355.2Q753.8,351.2 757.8,351.2H765.8Q769.8,351.2 769.8,355.2V400Z" fill="#257de0"/>
+<path d="M771.8,400V344.0Q771.8,340.0 775.8,340.0H783.8Q787.8,340.0 787.8,344.0V400Z" fill="#f47230"/>
+<g transform="translate(774.8,416) rotate(-40)"><text x="0.0" y="0.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">postgres *</text></g>
+<path d="M800.2,400V374.0Q800.2,370.0 804.2,370.0H812.2Q816.2,370.0 816.2,374.0V400Z" fill="#257de0"/>
+<path d="M818.2,400V353.4Q818.2,349.4 822.2,349.4H830.2Q834.2,349.4 834.2,353.4V400Z" fill="#f47230"/>
+<g transform="translate(821.2,416) rotate(-40)"><text x="0.0" y="0.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">rails</text></g>
+<path d="M846.8,400V364.6Q846.8,360.6 850.8,360.6H858.8Q862.8,360.6 862.8,364.6V400Z" fill="#257de0"/>
+<path d="M864.8,400V359.0Q864.8,355.0 868.8,355.0H876.8Q880.8,355.0 880.8,359.0V400Z" fill="#f47230"/>
+<g transform="translate(867.8,416) rotate(-40)"><text x="0.0" y="0.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">git *</text></g>
+<path d="M893.2,400V362.8Q893.2,358.8 897.2,358.8H905.2Q909.2,358.8 909.2,362.8V400Z" fill="#257de0"/>
+<path d="M911.2,400V375.9Q911.2,371.9 915.2,371.9H923.2Q927.2,371.9 927.2,375.9V400Z" fill="#f47230"/>
+<g transform="translate(914.2,416) rotate(-40)"><text x="0.0" y="0.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">nginx</text></g>
+<path d="M939.8,400V377.8Q939.8,373.8 943.8,373.8H951.8Q955.8,373.8 955.8,377.8V400Z" fill="#257de0"/>
+<path d="M957.8,400V379.6Q957.8,375.6 961.8,375.6H969.8Q973.8,375.6 973.8,379.6V400Z" fill="#f47230"/>
+<g transform="translate(960.8,416) rotate(-40)"><text x="0.0" y="0.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">linux *</text></g>
+<line x1="50.0" y1="400.0" x2="980.0" y2="400.0" stroke="#666666" stroke-width="1"/>
 </svg>

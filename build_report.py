@@ -155,26 +155,35 @@ def bars(name, title, sub, items):
     save(name, title, sub, w, bottom + 20, body)
 
 
-def dumbbell(name, title, sub, items):
+def columns(name, title, sub, items):
+    """Side-by-side columns per project: 2025 on the left, 2026 on the right."""
     items = sorted(items, key=lambda i: -i[2])
-    w, top, step, left, right = 760, 96, 24, 130, 40
-    hi = max(max(a, b) for _, a, b in items) * 1.05 or 1
+    w, top, bottom, left, right, bar = 1000, 100, 400, 50, 20, 16
+    hi = max(max(a, b) for _, a, b in items)
     tick = next(t for t in (1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 10 ** 6)
                 if hi / t <= 8)
-    sx = lambda v: left + v / hi * (w - left - right)
-    bottom = top + step * len(items)
-    body = [dot(30, 70, BLUE), text(42, 74, "2025", 12),
-            dot(90, 70, ORANGE), text(102, 74, "2026", 12)]
-    for k in range(int(hi // tick) + 1):
-        body += [line(sx(k * tick), top, sx(k * tick), bottom),
-                 text(sx(k * tick), bottom + 16, f"{k * tick:g}", 11, MUTED,
-                      "middle")]
+    hi = (int(hi // tick) + 1) * tick
+    sy = lambda v: bottom - v / hi * (bottom - top)
+    step = (w - left - right) / len(items)
+    body = []
+    for x, color, year in ((20, BLUE, "2025"), (90, ORANGE, "2026")):
+        body += [f'<rect x="{x}" y="64" width="12" height="12" rx="2" '
+                 f'fill="{color}"/>', text(x + 18, 74, year, 12)]
+    for t in range(0, hi + 1, tick):
+        body += [line(left, sy(t), w - right, sy(t)),
+                 text(left - 8, sy(t) + 4, t, 11, MUTED, "end")]
     for i, (lab, a, b) in enumerate(items):
-        y = top + i * step + 12
-        body += [text(left - 10, y + 4, lab, 12, anchor="end"),
-                 line(sx(a), y, sx(b), y, "#b8b8b8", 2),
-                 dot(sx(a), y, BLUE), dot(sx(b), y, ORANGE)]
-    save(name, title, sub, w, bottom + 32, body)
+        mid = left + (i + 0.5) * step
+        for x, v, color in ((mid - bar - 1, a, BLUE), (mid + 1, b, ORANGE)):
+            y, r = sy(v), min(4, bottom - sy(v))
+            body.append(f'<path d="M{x:.1f},{bottom}V{y + r:.1f}'
+                        f'Q{x:.1f},{y:.1f} {x + r:.1f},{y:.1f}'
+                        f'H{x + bar - r:.1f}Q{x + bar:.1f},{y:.1f} '
+                        f'{x + bar:.1f},{y + r:.1f}V{bottom}Z" fill="{color}"/>')
+        body.append(f'<g transform="translate({mid + 4:.1f},{bottom + 16}) '
+                    f'rotate(-40)">{text(0, 0, lab, 12, anchor="end")}</g>')
+    body.append(line(left, bottom, w - right, bottom, MUTED))
+    save(name, title, sub, w, bottom + 80, body)
 
 
 def monthly(rows):
@@ -274,10 +283,10 @@ def main():
     note = "Jan 1 - Dec 30 of each year. Bots excluded. * = commits, not PRs."
     bars("volume.svg", "Change in merged changes, 2025 to 2026", note,
          [(label(s), s["n_pct"]) for s in summary])
-    dumbbell("size.svg", "Median size of a merged change (lines added + deleted)",
+    columns("size.svg", "Median size of a merged change (lines added + deleted)",
              note, [(label(s), s["median_2025"], s["median_2026"])
-                    for s in summary])
-    dumbbell("per_author.svg", "Merged PRs per active author",
+                   for s in summary])
+    columns("per_author.svg", "Merged PRs per active author",
              "Human authors with at least one merged PR that year. "
              "PR projects only.",
              [(label(s), s["per_author_2025"], s["per_author_2026"])
